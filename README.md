@@ -1,6 +1,6 @@
 # LOTTUS SIMA / AMS — Estação 3: Módulo de Vedação Automatizado
 
-Firmware embarcado desenvolvido em **ANSI C (ESP-IDF)** para o controle do subsistema de vedação do projeto **LOTTUS SIMA (Sistema Industrial Modular Adaptável)** — TCC do curso Técnico em Eletroeletrônica (**SENAI de Jandira**, 2026).
+Firmware embarcado desenvolvido em **C (ESP-IDF)** para o controle do subsistema de vedação do projeto **LOTTUS SIMA (Sistema Industrial Modular Adaptável)** — TCC do curso Técnico em Eletroeletrônica (**SENAI de Jandira**, 2026).
 
 ## ⚙️ Arquitetura de Hardware
 * **Microcontrolador:** ESP32
